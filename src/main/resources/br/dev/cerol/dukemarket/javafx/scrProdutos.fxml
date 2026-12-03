@@ -28,8 +28,8 @@
       <AnchorPane layoutX="399.0" layoutY="317.0" prefHeight="178.0" prefWidth="223.0" style="-fx-background-color: white;">
          <children>
             <Button fx:id="btnExcluir" layoutX="14.0" layoutY="117.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="181.0" text="Excluir" />
-            <Button fx:id="btnNovo" layoutX="13.0" layoutY="54.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="181.0" text="Novo" />
-            <Button fx:id="btnSalvar" layoutX="13.0" layoutY="86.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="181.0" text="Salvar" />
+            <Button fx:id="btnNovo" layoutX="13.0" layoutY="54.0" mnemonicParsing="false" onAction="#btnNovoClick" prefHeight="25.0" prefWidth="181.0" text="Novo" />
+            <Button fx:id="btnSalvar" layoutX="13.0" layoutY="86.0" mnemonicParsing="false" onAction="#btnSalvarClick" prefHeight="25.0" prefWidth="181.0" text="Salvar" />
          </children>
       </AnchorPane>
       <AnchorPane layoutX="4.0" layoutY="317.0" prefHeight="178.0" prefWidth="400.0" style="-fx-background-color: white;">
